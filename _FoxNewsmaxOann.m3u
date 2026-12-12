@@ -138,9 +138,6 @@ http://tvsen7.aynascope.net/hbo/index.m3u8
 #EXTINF:-1 tvg-chno="881" tvg-id="HBOHits.us@East",HBO Hits (720p)
 http://tvsen7.aynascope.net/hbo2/index.m3u8
 
-#EXTINF:-1 tvg-chno="884" tvg-id="HBO 2 East" tvg-name="HBO 2 East" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s68140_dark_360w_270h.png" group-title="TV",HBO 2
-http://23.237.104.106:8080/USA_HBO2/index.m3u8
-
 #EXTINF:-1 tvg-chno="885" tvg-id="464953" tvg-name="HBO Comedy" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s59839_dark_360w_270h.png" group-title="TV",HBO Comedy
 http://mytvstream.net:8080/live/30550113/30550113/17773.m3u8
 
