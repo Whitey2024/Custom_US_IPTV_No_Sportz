@@ -131,12 +131,11 @@ https://s10host2.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60
 https://s4host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config5/playlist.m3u8?ads.cdnhost=s4host5.localnow.api.cms.amdvids.com&ads.playbackid=6A5F5D5D-9634-4611-8E1B-CBB94EDE0CB0&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=6A5F5D5D-9634-4611-8E1B-CBB94EDE0CB0&ads.n4=content_name&ads.v4=EPG%20%7C%20WXMI%20Grand%20Rapids%20MI&ads.n21=content_custom_3_param&ads.v21=channel&ads.n22=content_provider&ads.v22=wxmi&ads.n23=device_type&ads.v23=&ads.n24=channel_rating&ads.v24=TV-PG&ads.n25=ua&ads.v25=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n26=channel_id&ads.v26=6A5F5D5D-9634-4611-8E1B-CBB94EDE0CB0&ads.n27=channel_brand_id&ads.v27=AMDB012760&ads.n28=app_version&ads.v28=0.0.0&ads.n29=pos&ads.v29=midroll&ads.n30=channel_corp&ads.v30=Scripps%20Media%20INC&ads.n31=w&ads.v31=1920&ads.n32=h&ads.v32=1080&ads.n33=channel_genre&ads.v33=News&ads.n34=dnt&ads.v34=&ads.n35=url&ads.v35=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n36=content_livestream&ads.v36=1&ads.n37=content_custom_2_param&ads.v37=AMDB012760&ads.n38=content_type&ads.v38=channel&ads.n39=app_bundle&ads.v39=&ads.n40=channel_ext_id&ads.v40=627019e4a75ccf667035a4f9&ads.n41=content_producer_name&ads.v41=Scripps%20Media%20INC&ads.n42=gpp&ads.v42=&ads.n43=app_store_url&ads.v43=&ads.n44=did&ads.v44=&ads.n45=channel_title&ads.v45=EPG%20%20WXMI%20Grand%20Rapids%20MI&ads.n46=gpp_sid&ads.v46=&ads.n47=channel_name&ads.v47=EPG%20%20WXMI%20Grand%20Rapids%20MI&ads.n48=ip&ads.v48=86.48.9.131&ads.n49=device_make&ads.v49=&ads.n50=channel_company_id&ads.v50=AMDP500135&ads.n51=us_privacy&ads.v51=1YNY&ads.n52=content_custom_1_param&ads.v52=6A5F5D5D-9634-4611-8E1B-CBB94EDE0CB0&ads.n53=device_model&ads.v53=&ads.n54=network_name&ads.v54=wxmi&ads.n55=app_name&ads.v55=&ads.n56=ifa_type&ads.v56=&ads.n57=cust_devicename&ads.v57=desktop_web&ads.n58=channel_language&ads.v58=en
 
 # HBO
+#EXTINF:-1 tvg-id="CineSony.us@SD",Cine Sony (720p)
+https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="880" tvg-id="HBO.us@East",HBO (720p)
-http://tvsen7.aynascope.net/hbo/index.m3u8
-
-#EXTINF:-1 tvg-chno="881" tvg-id="HBOHits.us@East",HBO Hits (720p)
-http://tvsen7.aynascope.net/hbo2/index.m3u8
+#EXTINF:-1 tvg-id="SonyMovies.us@SD",Sony Movies (720p)
+https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="885" tvg-id="464953" tvg-name="HBO Comedy" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s59839_dark_360w_270h.png" group-title="TV",HBO Comedy
 http://mytvstream.net:8080/live/30550113/30550113/17773.m3u8
